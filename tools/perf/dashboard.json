@@ -1,0 +1,52 @@
+{
+ "slug": "dbb59996-75ec-49df-b5c9-77ea84cef557",
+ "url": "https://claude.ai/artifact/U8aWSJ5hHu8mSWGBotoaer",
+ "title": "Content performance & morning briefing",
+ "datasets": {
+  "ss_daily": {
+   "asset_id": "1e7914600c9706afadb861547bbc4790",
+   "rows_sha": "1e99ebcd90125291c1322ff2ebf96257649e80137e96a3c07d218758cabf6816",
+   "published": "2026-12-16T13:50:00-07:00"
+  },
+  "ss_items": {
+   "asset_id": "1e9a0a7578470fef96ac39275f0b0f95",
+   "rows_sha": "af2f0c89eab9d19c47ad6b85cae14f04ffdf1274e2d76b49ad07e44f1bfdf374",
+   "published": "2026-12-16T23:43:43.671Z"
+  },
+  "li_tags": {
+   "asset_id": "c937734fff045b425fd5f4274e9fdca9",
+   "rows_sha": "c9cec9817682eb984d6625bfdc6cf18553892f4cfcbc1e7fb140b63baae044e8",
+   "published": "2026-12-16T13:50:00-07:00"
+  },
+  "hot_topics": {
+   "asset_id": "7cdfe33243a841f5f228aacd976f9752",
+   "rows_sha": "780e2e12910a14f382a36c87df02b9262ab4b08faa323fbbc3fb24f768daff79",
+   "published": "2026-12-16T13:50:00-07:00"
+  },
+  "trends": {
+   "asset_id": "867f8771880232ca3276bc1e6ee7eabb",
+   "rows_sha": "bda2d1b89137c276d6b16a47405ecdf4a7e8e1b240e4996373c17ca7f63927bd",
+   "published": "2026-12-16T13:50:00-07:00"
+  },
+  "briefing": {
+   "asset_id": "1087f168c8730fb370912c55185ea6d6",
+   "rows_sha": "5b42557473c1ad8f5ab3a5cb5daf08aedc5269169dd705c2dd691019bd706313",
+   "published": "2026-12-16T23:48:39.867Z"
+  },
+  "creators": {
+   "asset_id": "9adecab1d01a63d8f82e6322fe41b254",
+   "rows_sha": "ce4dc2585ac9c015f501c2bfaf39dfd73b0666ad6e973de581d2970336d1c73f",
+   "published": "2026-12-16T23:43:43.672Z"
+  },
+  "creator_posts": {
+   "asset_id": "414722e39caddf7c68a8789a43e59400",
+   "rows_sha": "1cf5cd9e158256a6a9ee9077bfd5beb530d95249536de301a8b547ac64fd1b55",
+   "published": "2026-12-16T23:43:43.672Z"
+  },
+  "patterns": {
+   "asset_id": "d7e19eb78811edcf992a52c772e579e4",
+   "rows_sha": "2b2e899bd47808144901045e1a4cebe421d72362635f2bd3bbc57619cc685e8b",
+   "published": "2026-12-16T23:43:43.672Z"
+  }
+ }
+}

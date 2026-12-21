@@ -17,6 +17,9 @@ If there's no post, ask her to paste it and stop there.
 
 Also read this week's `outputs/linkedin/interview-<date>.md` if there is one. Hooks still come only from the post. But when a letter is missing, the AskUserQuestion options can point her to the interview answers that might hold it, so she can add it to the post.
 
+## The bucket
+Read the post's bucket in `Post rules/linkedin-posts.md` (reach, trust or proof) before picking the 3 strongest. Reach: the hook she'd get argued with over. Trust: the one that shows her judgment, told to a CFO. Proof: the one that names the result or the file. If the draft has no bucket, say which one it reads like. A new opening must not cut the line about the guide or the closing question.
+
 ## Voice DNA
 Write the hooks with the `ql-voice` skill's rules and samples: `Newsletter voice/voice.md`, `Newsletter voice/samples-posts.md`, `Newsletter voice/never-use.md` and the strict rules (plain words, no em dashes). On LinkedIn she writes short and casual, with her own asides in parentheses.
 

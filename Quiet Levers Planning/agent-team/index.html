@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Quiet Levers agent team</title>
+<meta name="claude:search" content="An org chart for a newsletter's team of AI agents. The owner sits at the top and agents branch below. Click a card to change an agent's job, boss, skills, app access and instructions, drag a card to move it, or add and remove agents. A strip shows the path a draft takes to approval. Stone, ink, coral and lilac. Also an agent org chart, agent control panel, team builder, or something like Paperclip.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#E9E3D8,#1F1E1C);--panel:light-dark(#F6F2EA,#2A2926);--ink:light-dark(#141414,#E9E3D8);--mute:light-dark(#5A554D,#B0A99C);--line:light-dark(#CFC7B8,#4A4741);--coral:#E8643A;--lilac:#DCD0F5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,40px) max(3vw,16px)}
+main{flex:1;width:100%}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,46px);text-wrap:balance}h2{font-size:clamp(24px,3vw,32px)}
+p{margin:0;max-width:66ch}
+claude-header{display:flex;align-items:center;gap:12px;margin-bottom:22px;--claude-color:var(--ink);--claude-background:transparent;--claude-radius:0;--claude-font-family:Inter,sans-serif}
+.brand{font:800 19px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin-right:auto}
+.brand::after{content:"";display:inline-block;width:8px;height:8px;background:var(--coral);margin-left:3px}
+.top{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between}
+.top>div{flex:1 1 420px}.top p{margin-top:12px}
+.note{display:inline-block;background:var(--lilac);color:#141414;padding:2px 9px;font-weight:600;font-size:15px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:none;color:inherit;cursor:pointer}
+button.go{background:var(--coral);border-color:var(--coral);color:#141414}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+#chart{margin-top:30px;overflow-x:auto;padding:4px 4px 12px}
+#chart ul{list-style:none;margin:0;padding:24px 0 0;display:flex;justify-content:center;position:relative}
+#chart>ul{padding:0}
+#chart li{flex:1 1 0;min-width:152px;max-width:250px;position:relative;padding:24px 6px 0;display:flex;flex-direction:column;align-items:center}
+#chart li:has(ul){max-width:none}
+#chart>ul>li{padding-top:0}
+#chart ul ul::before,#chart ul ul>li::after{content:"";position:absolute;top:0;left:calc(50% - 1px);width:2px;height:24px;background:var(--ink)}
+#chart ul ul>li::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--ink)}
+#chart ul ul>li:first-child::before{left:calc(50% - 1px)}#chart ul ul>li:last-child::before{right:calc(50% - 1px)}#chart ul ul>li:only-child::before{display:none}
+.card{width:100%;max-width:300px;background:var(--panel);border:1.5px solid var(--ink);padding:14px;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:7px}
+#chart ul ul ul .card{min-height:212px}
+.card.you{background:var(--ink);color:var(--bg);cursor:default;text-align:center;padding:14px 22px}
+.card.off{border-style:dashed;border-color:var(--mute);background:none}
+.card:not(.you):hover{border-color:var(--coral)}.card.over{outline:4px solid var(--coral);outline-offset:2px}.card.drag{opacity:.45}
+.card strong{font:800 20px/1.15 "Inter Tight",Inter,sans-serif;letter-spacing:-.015em}
+.card span{font-size:14px;line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto;padding-top:4px}.chips b{background:var(--lilac);color:#141414;font-weight:600;font-size:13px;line-height:1.5;padding:0 6px}
+.chips b.no{background:none;color:var(--mute);padding:0;font-weight:500}
+.empty{border:1.5px dashed var(--mute);padding:34px 22px;text-align:center}.empty p{margin:0 auto 14px}
+.dark{background:#141414;color:#E9E3D8}.dark :focus-visible{outline-color:var(--coral)}
+.path{display:flex;flex-wrap:wrap;list-style:none;margin:18px 0 0;padding:0;gap:12px 0}
+.path li{flex:1 1 112px;border-top:3px solid #E9E3D8;padding:12px 16px 0 0;position:relative}
+.path li::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;background:#E9E3D8;border-radius:50%}
+.path li:last-child{border-color:transparent}.path li.end::before{background:var(--coral)}
+.path b{display:block;font-size:17px}.path small,.dark p{font-size:14.5px;color:#C9C1B3}.dark p{margin-top:16px}
+dialog{border:0;border-left:3px solid var(--ink);background:var(--bg);color:var(--ink);padding:0;margin:0 0 0 auto;width:min(520px,100vw);max-width:none;height:100%;max-height:none;overflow:auto}
+dialog::backdrop{background:#141414a8}
+form{padding:24px max(22px,4%) 0;display:grid;gap:18px}
+label,legend{font-weight:600;font-size:15px}label small,legend small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;font:400 16px/1.45 Inter,sans-serif;color:inherit;background:var(--panel);border:1.5px solid var(--mute);border-radius:0;padding:10px 12px;margin-top:6px;min-height:44px}
+textarea{resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end}
+fieldset{border:0;margin:0;padding:0}.ck{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:4px}
+.ck label,.on{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:500;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--coral);margin:0;flex:none}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1.5px solid var(--ink);padding:14px 0;display:flex;flex-wrap:wrap;gap:10px}.bar #del{margin-left:auto;border-color:transparent;text-decoration:underline}
+#err{font-weight:600}#err:empty{display:none}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:6px 8px 6px 18px;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);z-index:5}
+#toast[hidden]{display:none}#toast button{border:0;text-decoration:underline;padding:0 10px}
+@media(max-width:640px){
+#chart ul,#chart>ul{display:block;padding:0}#chart ul ul{margin-left:14px;border-left:2px solid var(--ink);padding:0}
+#chart li,#chart li:has(ul){max-width:none;padding:12px 0 0 16px;display:block}#chart>ul>li{padding-left:0}
+#chart ul ul::before,#chart ul ul>li::before{display:none}#chart ul ul>li::after{top:36px;left:0;width:16px;height:2px}
+.card,#chart ul ul ul .card{max-width:none;min-height:0}.card.you{text-align:left}
+.path li{flex-basis:100%;border-top:0;border-left:3px solid #E9E3D8;padding:0 0 14px 20px;margin-left:7px}.path li::before{top:3px;left:-9px}.path{gap:0}}
+</style></head><body>
+<main class="wrap">
+<claude-header><span class="brand">Quiet Levers</span></claude-header>
+<div class="top"><div><h1>Agent team</h1>
+<p>Click a card to change that agent's job, skills and access. Drag a card onto another to change who it reports to.</p>
+<p><span class="note" id="state">Setup only. No agents run from this chart yet.</span></p></div>
+<button class="go" id="add" type="button" disabled>Add an agent</button></div>
+<div id="chart" aria-live="polite"><div class="empty"><p>Loading your team…</p></div></div>
+</main>
+<section class="dark"><div class="wrap"><h2>How a draft reaches you</h2><div id="path"></div>
+<p>Agents that are switched off are skipped. To change the order, open an agent and pick who gets its finished work.</p></div></section>
+<dialog id="ed" aria-labelledby="edt"><form id="f" method="dialog" novalidate>
+<h2 id="edt">Agent</h2>
+<label for="fname">Name<input id="fname" maxlength="40" autocomplete="off"></label>
+<label for="fjob">Job<small>One sentence. It shows on the card.</small><textarea id="fjob" rows="2" maxlength="220"></textarea></label>
+<div class="two"><label for="fboss">Reports to<select id="fboss"></select></label><label for="fnext">Hands finished work to<select id="fnext"></select></label></div>
+<fieldset><legend>Skills<small>Your existing Quiet Levers skills. Publishing is left out on purpose.</small></legend><div class="ck" id="fsk"></div></fieldset>
+<fieldset><legend>Can open<small>Anything not ticked stays closed to this agent.</small></legend><div class="ck" id="fto"></div></fieldset>
+<label for="fnotes">Instructions<textarea id="fnotes" rows="6" maxlength="4000"></textarea></label>
+<div class="two"><label for="flimit">Most runs a day<input id="flimit" type="number" min="1" max="20" inputmode="numeric"></label><label for="fback">Can send work back<select id="fback"><option value="0">Never</option><option value="1">Once</option><option value="2">Twice</option><option value="3">Three times</option></select></label></div>
+<label class="on" for="fon"><input type="checkbox" id="fon"> Switched on</label>
+<p id="err" role="alert"></p>
+<div class="bar"><button class="go" id="save" type="submit">Save</button><button type="button" id="cancel">Cancel</button><button type="button" id="del">Delete agent</button></div>
+</form></dialog>
+<div id="toast" role="status" hidden><span></span><button type="button"></button></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const SK=[["ql-notes-scan","Spot Notes taking off"],["ql-research-dashboard","Research dashboard"],["ql-morning-brief","Daily numbers and trends"],["ql-tree-update","Month-end tree update"],["ql-feed-notes","Write Substack Notes"],["ql-linkedin-ideas","LinkedIn ideas and drafts"],["ql-linkedin-hooks","LinkedIn hooks"],["ql-drafting","Newsletter articles"],["ql-voice","Your voice"],["ql-seo-check","Search check"],["ql-comment-targets","Notes to comment on"],["quiet-levers-pipeline-capture","Save to Content Pipeline"]];
+const TO=[["web","Web search"],["gmail","Gmail newsletters"],["notion","Notion"],["taplio","Taplio numbers"],["canva","Canva"]];
+const h=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+let db=null,A=new Map(),loaded=false,cur=null,start="",toastT=0;
+const arr=v=>Array.isArray(v)?v:[];
+const list=()=>[...A].map(([id,d])=>({...d,id})).sort((a,b)=>(a.order||0)-(b.order||0)||String(a.name).localeCompare(String(b.name)));
+const under=(id,s=new Set())=>{for(const a of A)if(a[1].boss===id&&!s.has(a[0])){s.add(a[0]);under(a[0],s)}return s};
+// an agent whose boss is missing, or in a circle, hangs from the owner so it never disappears
+const bossOf=a=>{let b=a.boss,seen=new Set([a.id]);while(b&&b!=="you"){if(!A.has(b)||seen.has(b))return"you";seen.add(b);b=A.get(b).boss}return a.boss&&A.has(a.boss)?a.boss:"you"};
+
+function card(a){
+  const c=h("div",{className:"card"+(a.on?"":" off"),tabIndex:0,draggable:true},h("strong",{textContent:a.name||"Unnamed"}),h("span",{textContent:a.job||"No job written yet"}));
+  c.setAttribute("role","button");c.setAttribute("aria-label",`${a.name}, ${a.on?"on":"off"}. Open settings`);c.dataset.id=a.id;
+  const t=arr(a.tools).map(x=>TO.find(y=>y[0]===x)?.[1]||String(x));
+  const ch=h("div",{className:"chips"});if(!a.on)ch.append(h("b",{className:"no",textContent:"Switched off"}));
+  else if(t.length)t.forEach(x=>ch.append(h("b",{textContent:x})));else ch.append(h("b",{className:"no",textContent:"Your project files only"}));
+  c.append(ch);return c}
+function branch(id,L){const k=L.filter(a=>bossOf(a)===id);if(!k.length)return"";const u=h("ul");k.forEach(a=>u.append(h("li",{},card(a),branch(a.id,L))));return u}
+function draw(){
+  const L=list(),box=$("chart"),foc=document.activeElement?.dataset?.id;
+  $("add").disabled=!loaded||!db;
+  if(!L.length){const b=h("button",{type:"button",className:"go",textContent:"Add your first agent",onclick:()=>open(null)});box.replaceChildren(h("div",{className:"empty"},h("p",{textContent:"No agents yet. Add one and it will report to you."}),b))}
+  else{const you=h("div",{className:"card you"},h("strong",{textContent:"Hannah"}),h("span",{textContent:"Approves every draft and does the posting"}));you.dataset.id="you";box.replaceChildren(h("ul",{},h("li",{},you,branch("you",L))))}
+  if(foc)box.querySelector(`[data-id="${CSS.escape(foc)}"]`)?.focus();
+  drawPath(L)}
+function nextOf(a){let n=a.next||"you",g=0;while(n!=="you"&&g++<50){const x=A.get(n);if(!x)return"you";if(x.on)return n;n=x.next||"you"}return"you"}
+function drawPath(L){
+  const on=L.filter(a=>a.on),hit=new Set(on.map(nextOf)),seen=new Set(),out=[];
+  for(const s of on.filter(a=>!hit.has(a.id))){const u=h("ul",{className:"path"});let a=s,g=new Set();
+    while(a&&!g.has(a.id)){g.add(a.id);seen.add(a.id);const b=+a.back||0;u.append(h("li",{},h("b",{textContent:a.name}),h("small",{textContent:b?`Can send it back ${["","once","twice","three times"][b]||b+" times"}`:""})));const n=nextOf(a);a=n==="you"?null:{...A.get(n),id:n}}
+    u.append(a?h("li",{},h("b",{textContent:"Goes round in a circle"}),h("small",{textContent:`Back to ${a.name}. Pick someone else.`})):h("li",{className:"end"},h("b",{textContent:"You"}),h("small",{textContent:"Approve it, or send it back with a comment"})));out.push(u)}
+  const lost=on.filter(a=>!seen.has(a.id));if(lost.length)out.push(h("p",{textContent:`${lost.map(a=>a.name).join(" and ")} hand work to each other in a circle. Open one and pick who gets its finished work.`}));
+  if(!on.length)out.push(h("p",{textContent:loaded?"Switch on an agent to see the path.":""}));
+  $("path").replaceChildren(...out)}
+
+const checks=(box,all,val,pre)=>{const v=arr(val),opts=[...all,...v.filter(x=>!all.some(y=>y[0]===x)).map(x=>[x,String(x)])];box.replaceChildren(...opts.map(([k,t])=>{const i=h("input",{type:"checkbox",id:pre+k,value:k,checked:v.includes(k)});return h("label",{htmlFor:pre+k},i,t)}))};
+const read=()=>({name:$("fname").value.trim(),job:$("fjob").value.trim(),boss:$("fboss").value,next:$("fnext").value,skills:[...$("fsk").querySelectorAll(":checked")].map(e=>e.value),tools:[...$("fto").querySelectorAll(":checked")].map(e=>e.value),notes:$("fnotes").value.trim(),limit:Math.min(20,Math.max(1,parseInt($("flimit").value)||1)),back:+$("fback").value,on:$("fon").checked});
+const pick=(sel,L,v)=>{sel.replaceChildren(h("option",{value:"you",textContent:"You"}),...L.map(a=>h("option",{value:a.id,textContent:a.name})));sel.value=v;if(sel.selectedIndex<0)sel.value="you"};
+function open(id,draft){
+  const old=id&&A.get(id);if(id&&!old)return;cur=id;const d=old||{on:true,limit:1,back:0,boss:"you",next:"you"},no=id?under(id):new Set();
+  $("edt").textContent=old?old.name:"New agent";$("err").textContent="";$("del").hidden=!old;
+  const fill=d=>{$("fname").value=d.name||"";$("fjob").value=d.job||"";$("fnotes").value=d.notes||"";$("flimit").value=d.limit||1;$("fback").value=String(d.back||0);$("fon").checked=!!d.on;
+    pick($("fboss"),list().filter(a=>a.id!==id&&!no.has(a.id)),d.boss||"you");pick($("fnext"),list().filter(a=>a.id!==id),d.next||"you");checks($("fsk"),SK,d.skills,"s-");checks($("fto"),TO,d.tools,"t-")};
+  fill(d);start=JSON.stringify(read());if(draft)fill(draft);if(!$("ed").open)$("ed").showModal();$("ed").scrollTop=0}
+function toast(msg,label,fn){clearTimeout(toastT);const[s,b]=$("toast").children;s.textContent=msg;b.textContent=label||"Close";b.onclick=()=>{$("toast").hidden=true;fn?.()};$("toast").hidden=false;toastT=setTimeout(()=>$("toast").hidden=true,fn?12000:5000)}
+function shut(){const d=read(),id=cur,dirty=JSON.stringify(d)!==start;$("ed").close();cur=null;if(dirty)toast("Changes not saved.","Reopen",()=>open(id,d))}
+const why=e=>e?.code==="invalid_argument"?"You can view this chart but not change it.":"That didn't save. Check your connection and try again.";
+
+$("f").onsubmit=async e=>{e.preventDefault();const d=read();if(!d.name){$("err").textContent="Give the agent a name first.";$("fname").focus();return}
+  if(list().some(a=>a.id!==cur&&String(a.name).toLowerCase()===d.name.toLowerCase())){$("err").textContent="Another agent already has that name.";$("fname").focus();return}
+  $("save").disabled=true;try{const ref=cur?db.doc("agents/"+cur):db.collection("agents").doc();await ref.set({order:Date.now(),...(cur?A.get(cur):{}),...d});$("ed").close();cur=null;toast(`${d.name} saved.`)}catch(x){$("err").textContent=why(x)}$("save").disabled=false};
+$("cancel").onclick=shut;$("ed").addEventListener("cancel",e=>{e.preventDefault();shut()});
+$("del").onclick=async()=>{const id=cur,d={...A.get(id)};$("del").disabled=true;try{await db.doc("agents/"+id).delete();$("ed").close();cur=null;toast(`${d.name} deleted.`,"Undo",()=>db.doc("agents/"+id).set(d).catch(x=>toast(why(x))))}catch(x){$("err").textContent=why(x)}$("del").disabled=false};
+$("add").onclick=()=>open(null);
+const C=$("chart"),at=e=>e.target.closest?.(".card");let dragId=null;
+C.onclick=e=>{const c=at(e);if(c&&c.dataset.id!=="you")open(c.dataset.id)};
+C.onkeydown=e=>{const c=at(e);if(c&&c.dataset.id!=="you"&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open(c.dataset.id)}};
+const ok=c=>c&&dragId&&c.dataset.id!==dragId&&!under(dragId).has(c.dataset.id)&&A.get(dragId)?.boss!==c.dataset.id;
+C.ondragstart=e=>{const c=at(e);dragId=c?.dataset.id;e.dataTransfer.effectAllowed="move";e.dataTransfer.setData("text/plain",dragId||"");c?.classList.add("drag")};
+C.ondragover=e=>{const c=at(e);C.querySelectorAll(".over").forEach(x=>x!==c&&x.classList.remove("over"));if(ok(c)){e.preventDefault();c.classList.add("over")}};
+C.ondragend=()=>{dragId=null;C.querySelectorAll(".over,.drag").forEach(x=>x.classList.remove("over","drag"))};
+C.ondrop=async e=>{const c=at(e);if(!ok(c))return;e.preventDefault();const id=dragId,was=A.get(id).boss,to=c.dataset.id,nm=A.get(id).name;try{await db.doc("agents/"+id).update({boss:to});toast(`${nm} now reports to ${to==="you"?"you":A.get(to).name}.`,"Undo",()=>db.doc("agents/"+id).update({boss:was}).catch(x=>toast(why(x))))}catch(x){toast(why(x))}};
+
+const say=t=>{if(!A.size)C.replaceChildren(h("div",{className:"empty"},h("p",{textContent:t})))};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>$("ed").open?{id:cur,d:read()}:{});
+let back=null;const got=d=>{if(d?.d)back=d};hot?.ready?hot.ready(got):got(hot?.data);
+(async()=>{
+  const slow=setTimeout(()=>say("Your team is taking a while to load. It will appear here as soon as it does."),10000);
+  try{db=await window.claude?.use("db")}catch{db=null}
+  if(!db){clearTimeout(slow);say("Your team can't load here. Open this page on claude.ai while signed in.");return}
+  db.collection("agents").onSnapshot(s=>{if(s.metadata.fromCache&&!s.docs.length)return;clearTimeout(slow);if(!s.metadata.fromCache)loaded=true;A=new Map(s.docs.map(d=>[d.id,d.data()]));draw();if(back&&loaded){const b=back;back=null;open(b.id,b.d)}},
+    ()=>{clearTimeout(slow);$("add").disabled=true;A.size?toast("Lost the connection. Reload the page to keep editing."):say("Your team couldn't load. Reload the page to try again.")});
+})();
+}
+</script></body></html>

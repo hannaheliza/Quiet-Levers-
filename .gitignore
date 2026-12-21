@@ -1,3 +1,17 @@
-.env
+*.env
+.env*
+.mcp.json
 .DS_Store
 Thumbs.db
+__pycache__/
+
+# Stays on the computer: drafts, interviews, daily subscriber records, run logs
+inputs/data/
+inputs/perf/
+inputs/substack-stats/
+outputs/drafts/
+outputs/linkedin/
+outputs/notes/
+outputs/briefings/
+outputs/tree/
+evals/results/

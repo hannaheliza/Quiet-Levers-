@@ -1,0 +1,20 @@
+{
+ "note": "Format tags for Hannah's LinkedIn posts, keyed by Taplio activity id. Codes follow outputs/analysis/linkedin-playbook.md section 4 (F1-F10) plus P1 personal story, P2 leadership lesson, L lead magnet, O other. The morning brief adds new posts here.",
+ "rows": [
+  {"id": "urn:li:activity:7538966481368256512", "format": "F9", "hook_type": "named product/news", "topic": "ChatGPT for Accounting: questions before a 2nd AI tool"},
+  {"id": "urn:li:activity:7538596266742628352", "format": "F9", "hook_type": "principle", "topic": "Segregation of duties for AI agents"},
+  {"id": "urn:li:activity:7538230072441405441", "format": "F9", "hook_type": "observation", "topic": "4 questions before giving work to AI"},
+  {"id": "urn:li:activity:7536769196714541056", "format": "F7", "hook_type": "named source + number", "topic": "Gartner: AI spend on productivity vs decisions"},
+  {"id": "urn:li:activity:7536414431434457088", "format": "F10", "hook_type": "contrarian", "topic": "Skill vs workflow vs agent"},
+  {"id": "urn:li:activity:7536052061868769280", "format": "F8", "hook_type": "contrarian", "topic": "95% correct is still wrong (evals)"},
+  {"id": "urn:li:activity:7535689649927860224", "format": "F6", "hook_type": "first-person", "topic": "Keep / maybe / drop: Claude Code tools 2026"},
+  {"id": "urn:li:activity:7534258911550504960", "format": "F10", "hook_type": "first-person", "topic": "metrics.md file"},
+  {"id": "urn:li:activity:7533881423200493568", "format": "F8", "hook_type": "contrarian", "topic": "Not replacing Excel with AI"},
+  {"id": "urn:li:activity:7533519230558699521", "format": "F2", "hook_type": "first-person", "topic": "Playground plugin for budgets"},
+  {"id": "urn:li:activity:7530629785413148672", "format": "O", "hook_type": "announcement", "topic": "AI CFO Office conversation"},
+  {"id": "urn:li:activity:7529182199384899584", "format": "F9", "hook_type": "instruction", "topic": "30-second checklist before Claude touches the close"},
+  {"id": "urn:li:activity:7528793068712542208", "format": "F7", "hook_type": "principle", "topic": "Guardrails matter more than the tool"},
+  {"id": "urn:li:activity:7528098941884764160", "format": "F6", "hook_type": "first-person", "topic": "Claude Code mods for finance"},
+  {"id": "urn:li:activity:7514466496564113408", "format": "O", "hook_type": "reshare", "topic": "Finance engineer article reshare"}
+ ]
+}

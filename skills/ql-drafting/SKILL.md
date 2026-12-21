@@ -50,4 +50,5 @@ test, not a deep dive: 500–700 words, ending on the "Keep, drop or maybe?" ver
 
 # Output
 Write to `outputs/drafts/post-<slug>.md`. Surface 2–3 specific choices you made (hook angle, any
-directional numbers, length) for Hannah to push on. Then STOP for Gate 2 and iterate on her edits.
+directional numbers, length) for Hannah to push on. Add one line each for the posts that will carry it: the
+LinkedIn PDF and the two proof Notes (`Post rules/substack-posts.md` → "The weekly article"). Just the idea, not drafts. Then STOP for Gate 2 and iterate on her edits.

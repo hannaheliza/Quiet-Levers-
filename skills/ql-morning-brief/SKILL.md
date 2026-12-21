@@ -19,7 +19,12 @@ Work from the project root. Keep going if one step fails: note it, and it goes i
 ## 0. Rules to load first
 - `inputs/brand/brand.md`: audience (senior execs, PE partners first), lanes, and the guardrails
   (practitioner-teaching framing only, never name an employer, never imply more than one job).
-- `outputs/analysis/linkedin-playbook.md` sections 3, 4 and 8 (rules, format codes F1–F10, rejected ideas).
+- `Post rules/linkedin-posts.md` and `Post rules/substack-posts.md`: the buckets (reach, trust, proof) and what each post
+  needs. They win over the playbook.
+- `outputs/analysis/linkedin-playbook.md` sections 4 and 8 (format codes F1–F12, rejected ideas).
+- `outputs/research/newsletter-ideas.md`: ideas from the newsletters Hannah gets. An unattended run never opens her inbox;
+  it only reads this file. If "Last read" is more than 3 days old, add one line under Action needed: "Newsletters last read
+  <date>. Run the daily scan or ask for LinkedIn ideas to refresh."
 - Never use Hannah's real revenue close (or any employer data) as example material. Hypothetical only.
 
 ## 1. Her Substack numbers
@@ -33,7 +38,7 @@ fails, put "Substack login cookie expired: re-paste SUBSTACK_SID in .env" under 
 - Save `inputs/perf/TODAY/linkedin-own.json` as `{rows:[{id, posted, impressions, likes, comments, shares, media_type}]}`
   (daily history for later analysis).
 - Any post id missing from `tools/perf/li-tags.json`: append `{id, format, hook_type, topic}` using the
-  playbook codes (F1–F10, P1, P2, L, O). Keep the file's existing rows and note.
+  playbook codes (F1–F12, P1, P2, L, O). Keep the file's existing rows and note.
 
 ## 3. The 20 tracked creators (`tools/perf/creators.json`)
 - **LinkedIn (≤ 10 Taplio calls; `search_inspiration` shares a 50/day allowance with Hannah):** for each
@@ -66,12 +71,16 @@ finance-function angle, AI agent incidents and controls, budgeting/planning with
   8–14 rows, most important first. Real dates and working URLs only.
 
 ## 5. Hot-topic list (`outputs/briefings/hot-topics.json`)
-Rows: `{id, topic, angle, platform, format, heat, why_now, target_week, sources, status, first_seen, last_seen}`.
+Rows: `{id, topic, angle, platform, bucket, format, heat, why_now, target_week, sources, status, first_seen, last_seen}`.
+`bucket` is `Reach`, `Trust` or `Proof`. Fill it in on older rows that don't have one.
 - A topic that shows up again: `last_seen` = TODAY, heat = max(old, new), merge sources (max 3).
 - Not seen for 3+ days: heat − 1 per run. Heat below 4: status "dropped".
 - Hannah posted it (LinkedIn post or Substack Note/post in the last 2 days covers it): status "used".
-- Add new topics so 8–12 stay active. Each has a usable angle for a CFO/PE reader (what to ask, check or
-  decide this week), a playbook format code, and passes the PE-partner screen. None repeats her last 30
+- Open ideas in `outputs/research/newsletter-ideas.md` count as candidates. Don't use one marked "not confirmed" until you've
+  found its original source.
+- Add new topics so 8–12 stay active, with at least 3 in each of Reach and Proof and 2 in Trust. Each has an angle
+  Hannah can take a position on, test or show (not a list of questions to ask a team), a playbook format code, and
+  passes the PE-partner screen. None repeats her last 30
   days of posts or the playbook's rejected list.
 - Dedupe new topics against the Notion Content Pipeline (`notion-search` with
   `data_source_url` = `collection://9da9d0b8-47a6-4cd7-9ddf-16be317fd614`); if one overlaps, keep it and
@@ -85,7 +94,8 @@ Use exactly these `##` headings, bullets starting with `- `, links as `[label](u
   engagement), LinkedIn followers and Substack subscribers change, any post or Note that is clearly
   beating or missing her median.
 - `## What moved in the last 24h`: 3–5 bullets, each with a link and the finance angle.
-- `## Take for this week`: the 2 hottest active topics, each with a first line she could post.
+- `## Take for this week`: the 2 hottest active topics from different buckets, each with its bucket, a first line she
+  could post, and the guide that goes with it (`Post rules/guides-to-link.md`).
 - `## Watch list`: 2–3 developing stories.
 Name her scheduled posts by date and title ("your Dec 21 post \"Five checks…\""), never by the
 plan's letter (A, B, D…): she reads this on her phone without the plan open.

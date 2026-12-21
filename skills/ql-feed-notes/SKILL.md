@@ -1,17 +1,17 @@
 ---
 name: ql-feed-notes
-description: Weekly Substack Notes batch for Quiet Levers (feed posts, NOT newsletter articles). Drafts the week's ~7 Notes from the evidence-based playbook (outputs/analysis/notes-playbook.md): REACH vs CONVERT jobs, archetypes C1/C2/R1-R5/T1, scored against evals/notes-rubric.md before Hannah sees them. Also runs the weekly evals step (fills last week's outcomes in evals/results/notes-log.csv) and a "latest Claude news → good short post?" pass. Use when Hannah asks for Notes / feed posts / short posts / "the week's notes" / "weekly notes batch", or as part of a research run. The daily breakout scan is ql-notes-scan.
+description: Weekly Substack Notes batch for Quiet Levers (feed posts, NOT newsletter articles). Drafts the week's 7 Notes in her reach, trust and proof buckets (rules in Post rules/substack-posts.md), with a matching guide attached to every proof Note, scored against evals/notes-rubric.md before Hannah sees them. Reads the latest relevant newsletters in her inbox for ideas first. Also runs the weekly evals step (fills last week's outcomes in evals/results/notes-log-Hannah.csv) and a "latest Claude news → good short post?" pass. Use when Hannah asks for Notes / feed posts / short posts / "the week's notes" / "weekly notes batch", or as part of a research run. The daily breakout scan is ql-notes-scan.
 ---
 
 # Quiet Levers — Feed Notes (Substack Notes track)
 
 Short-form is a different product from the teaching articles. A **Note** is one sharp idea in
-~50–150 words: a hook that stops the scroll, a single take or example, and a line that invites a
-reply. No walkthrough, no five-section structure.
+~50–150 words: a hook that stops the scroll, a single take or example, and an ending that
+fits its bucket. No walkthrough, no five-section structure.
 
 # First, load the lanes and guardrails
-Read `inputs/brand/brand.md`. Same three lanes (A finance ~60% / B parent-household ~25% / C general ~15%)
-and the SAME hard guardrail: practitioner-teaching framing only, never an employer, never "my job."
+Read `inputs/brand/brand.md`. Same lanes and mix as set there (finance first; parent and household only as a personal
+aside) and the SAME hard guardrail: practitioner-teaching framing only, never an employer, never "my job."
 A Note is short, but the W-2 rule still applies.
 
 # What a Substack "Note" actually is (do not confuse with articles)
@@ -21,24 +21,25 @@ lives at `…substack.com/p/…` and is NOT a Note. When the ask is for Notes, o
 
 ---
 
-# THE PLAYBOOK drives everything below
+# The rules come first
 
-**Read `outputs/analysis/notes-playbook.md` and `evals/notes-rubric.md` before drafting.** They replace
-the old format hierarchy (built on 34 QL Notes and restacks only; archived at
+**Read `Post rules/substack-posts.md` before anything else.** It decides the buckets, the weekly mix, what gets
+attached and how a Note ends. Where this skill or the playbook says something else, that file wins.
+Then read `Post rules/guides-to-link.md`, `evals/notes-rubric.md` and `outputs/analysis/notes-playbook-Hannah.md`
+(formats and examples; `notes-playbook.md` without "Hannah" is an older copy). They replace the old format hierarchy (built on 34 QL Notes and restacks only; archived at
 `inputs/data/archive-2026-09-05/ql-feed-notes-SKILL-before-2026-11-05.md`).
 
 The short version (evidence: 341 blind-tagged breakouts plus QL subscriber data, 2026-11-05):
-- Every Note has one job. **REACH** wins on emotion (celebration, humor, relatable, vulnerable).
-  **CONVERT** wins by showing a finance person building with AI. Pick the job first.
-- **Weekly mix (7), weighted by QL's own subscriber data since 2026-11-27:** 3× C1 build-in-public,
-  1× T1 react-now or restack with her take, 1× R1 milestone or R5 confession, 1× Conversation, and 1 to 2× C2 save-this.
-  C2 is a reach and replies format: 3 of the top 10 Notes in Nov, and the basics list got ❤10 and 💬4. Tie at least one
-  C2 a week to a live post so it can convert (the MCPs list, 2 subs). Every C2 item needs a receipt from her own work,
-  the items go in the text, and the list ends on its last item. Jokes (R3/R4) are swap-ins, max 1 a week. Before planning, read the
-  **Forecast model** tab of `inputs/substack-stats/ql-conversions.xlsx` and move slots toward the formats
-  with the highest forecast subs per Note. At 2026-11-27: C1 2.1 avg, R5 1.0, R1 1.0, C2 0.3, and R3, R4, tips and
+- Every Note has one job, its bucket. **REACH** wins on emotion (celebration, humor, relatable, vulnerable).
+  **TRUST** shows how she keeps AI safe. **PROOF** shows a finance person building with AI. Pick it first.
+- **Weekly mix (7), from Jan 4, 2027:** 4 proof (2× C1 build-in-public, 2× C2 save-this), 2 reach (1× T1 react-now or
+  restack with her take, 1× joke, R1 milestone or R5 confession) and 1 trust (the weekly Conversation Note, on control or judgment).
+  Every proof Note goes out with her own guide attached: 17 Notes with a guide brought 16 subscribers, 91 without brought 6.
+  Every C2 item comes from her own work or a published guide of hers, never made up, and the items go in the text. Jokes (R3/R4) max 1 a week.
+  Before planning, read the **Forecast model** tab of `inputs/substack-stats/ql-conversions.xlsx` and use it to choose
+  which formats fill the slots. Leave the bucket mix alone until the Feb 1 review. At 2026-11-27: C1 2.1 avg, R5 1.0, R1 1.0, C2 0.3, and R3, R4, tips and
   feature try-outs about 0.
-- **D1 Data + take (added 2026-12-05, testing, max 1 a week):** a verified AI-in-finance stat (who surveyed
+- **D1 Data + take (added 2026-12-05, testing, max 1 a week, takes a reach slot):** a verified AI-in-finance stat (who surveyed
   whom, year) → Hannah's habit or position with a receipt → one plain line on why. No link in the Note. Pull stats
   only from `outputs/notes/stat-bank.md`, where each was checked on the source page; add new ones the same way,
   never from a blog summary. Log results so the Forecast model can score D1 after ~4 runs.
@@ -53,9 +54,11 @@ The short version (evidence: 341 blind-tagged breakouts plus QL subscriber data,
   Hannah rejected a set on 2026-11-05 because they were written freehand outside the skill.
 - **Trend check before drafting** (every batch and every ad-hoc ask): read the latest
   `inputs/data/<date>/scan*-breakouts.json` and `outputs/notes/daily-scans/scan-*.md`, list what is breaking
-  out this week (archetype + example) plus the scans' "AI news and releases" tables, and give each draft a **Trend:** line naming the breakout pattern
+  out this week (archetype + example) plus the scans' "AI news and releases" tables and the open ideas in `outputs/research/newsletter-ideas.md`, and give each draft a **Trend:** line naming the breakout pattern
   it borrows the *shape* of (never the wording). If nothing fresh is in the scans (older than ~2 days), run
   `ql-notes-scan` steps 1 and 2 first.
+- **Newsletters before drafting** (every batch and every ad-hoc ask): follow `Post rules/newsletters.md`. If the ideas file
+  was already updated today, use it as it is. Put the `Newsletters:` line at the top of the batch file.
 - **Invoke the `ql-voice` skill with the Skill tool**, every time. Don't write "from memory of the voice".
 - **Voice pass on every draft, no exceptions** (rubric gate G3): read
   `Newsletter voice/samples-notes.md`, write with `ql-voice` Write-new, then run
@@ -64,10 +67,11 @@ The short version (evidence: 341 blind-tagged breakouts plus QL subscriber data,
 - **A reaction must add something:** the finance angle, a counter-case, a number, a caveat nobody raised.
 - **Images only when the image is the point:** a build screenshot, the joke, or the list visual.
 - **Never paste a bare URL** when the target is a Substack post. Restack the post so the card travels.
-- **The ending follows the goal** (playbook rule 2): a statement or punchline for reach, a genuine question for the
-  weekly Conversation Note. Never a link, never a tacked-on "thoughts?".
-- **Each week also gets one Conversation Note and one Personal Note** (playbook weekly mix), and save-this lists show
-  items in the text. During the attach test (Nov 7 to 20), attach a QL post wherever it fits naturally.
+- **The ending follows the bucket:** a statement or punchline for reach, a genuine question for trust, and for proof one line
+  that says what the attached guide adds or why to subscribe. One ask per Note. Never a tacked-on "thoughts?".
+- **Proof Notes attach the guide as a post card** (`compose_note`'s `linkUrl`), chosen from `Post rules/guides-to-link.md`.
+  The Note must still be worth reading without the click, and never summarizes the guide.
+- **No ".md" file names in the text.** Substack turns "claude.md" into a link to someone else's site. Write "Claude md file".
 - **Never invent** numbers, milestones or results. Leave `[N]` for Hannah. On Claude news, verify
   against `code.claude.com/docs/en/whats-new` or the `claude-api` skill before asserting specifics.
 - **Check what's already queued before planning the week.** Substack's scheduled Notes can't be read through
@@ -83,7 +87,7 @@ The short version (evidence: 341 blind-tagged breakouts plus QL subscriber data,
   count is `publication.email_subscribers` in the snapshot (what Hannah sees in her dashboard), never
   `subscribers_all_sources`, which runs about 8 higher. Watch the
   snapshot for the next round number.
-- **Save-this lists end on a statement, never a question.** The month-end tier list ended on "Where would you
+- **Save-this lists end on the last item or the line about the guide, never a question.** The month-end tier list ended on "Where would you
   move things?" and got ❤1 against a 13/14 score.
 
 # Sources (this is a reaction track — start from what others posted)
@@ -121,7 +125,8 @@ straight face — no "AI changes everything" fluff, no hot-take dunking. Reactio
    reaction to a rising post or news with her take. Posts get `POST` plus a series. Untagged items fall back
    to the overall average and blur the forecast. 21 items went untagged from Nov 16 to 27.
 4. **Rebuild the workbook:** `python -I tools/py/build_conversions.py`. Then read its Forecast model tab.
-5. **Update `evals/results/notes-log.csv`:**
+5. **Update `evals/results/notes-log-Hannah.csv`** (the current log; `notes-log.csv` is an older copy). The `job` column holds the
+   bucket (`REACH`, `TRUST`, `PROOF`), and the notes start with `Guide: <post>` or `Guide: none`:
    - Add a row for every Note posted since the last run, including Notes Hannah wrote herself and leftovers from
      older batches. Leave score and predicted blank if it wasn't drafted by this skill.
    - For rows posted 7+ days ago, fill `likes_7d`, `restacks_7d`, `replies_7d`, `subs` (from the snapshot
@@ -138,12 +143,13 @@ On the first Monday of the month, also do the calibration in `evals/README.md`.
 Also read this week's `outputs/notes/daily-scans/scan-*.md` for patterns and react targets.
 
 # Output → outputs/notes/weekly-batches/notes-YYYY-MM-DD.md
-Aim for **7 Notes** in the playbook's weekly mix (finance-first lane mix), plus the Claude-news pass.
+Aim for **7 Notes** in the weekly mix from `Post rules/substack-posts.md` (finance-first lane mix), plus the Claude-news pass.
 
 For each Note:
 - **Angle**: the one idea, in a phrase
 - **Lane** (A / B / C)
-- **Job + archetype**: REACH or CONVERT, plus C1 / C2 / R1 to R5 / T1 from the playbook
+- **Bucket + archetype**: REACH, TRUST or PROOF, plus C1 / C2 / R1 to R5 / T1 / D1 from the playbook
+- **Attach**: the guide (required for proof), the article she's reacting to, or "none"
 - **Draft Note**: the actual post text, ready to ship. Write it with the `ql-voice` skill
   (Write-new mode, short-form). Its strict rules win, so no em dashes in the Note text.
 - **Image**: what the image is (build screenshot / joke / list visual), or "none"
@@ -158,7 +164,7 @@ For each Note:
   The two 13/14 "breakout" calls in Nov (tier list, Andre) both came in low or normal early. The score isn't
   predicting yet.
 
-After Hannah approves Notes, append each one to `evals/results/notes-log.csv`
+After Hannah approves Notes, append each one to `evals/results/notes-log-Hannah.csv`
 (drafted, archetype, job, score, predicted), and add its planning forecast to `item-tags.csv` once it has an ID.
 
 Then a **Claude news → short post?** section: headline, link, verdict (Yes / Maybe / No), one-line

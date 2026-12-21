@@ -1,0 +1,157 @@
+{
+ "note": "The 20 tracked creators. Edit this list to swap someone in or out; the morning run pulls whoever is here. LinkedIn: Taplio author handle. Substack: profile handle (substack.com/@handle) and user id.",
+ "linkedin": [
+  {
+   "creator": "Kyle Wiggs",
+   "handle": "kylewiggs",
+   "profile_url": "https://www.linkedin.com/in/kylewiggs",
+   "followers": 2279,
+   "why_tracked": "About 2k followers; same-day Anthropic news reframed for wealth-management executives."
+  },
+  {
+   "creator": "Adesola Ajibola",
+   "handle": "ade-ajibola",
+   "profile_url": "https://www.linkedin.com/in/ade-ajibola",
+   "followers": 4981,
+   "why_tracked": "Group CFO near Hannah's size; board, cash and capital lists; comment-heavy audience."
+  },
+  {
+   "creator": "Nick Valiotti",
+   "handle": "valiotti",
+   "profile_url": "https://www.linkedin.com/in/valiotti",
+   "followers": 20484,
+   "why_tracked": "Data leadership; contrarian AI-versus-data-quality takes that executives share widely."
+  },
+  {
+   "creator": "Raj Polanki",
+   "handle": "raj-polanki",
+   "profile_url": "https://www.linkedin.com/in/raj-polanki",
+   "followers": 7262,
+   "why_tracked": "Board director and CIO partner; AI strategy and governance for executives."
+  },
+  {
+   "creator": "Bhanu Sharma",
+   "handle": "bhanusharma11",
+   "profile_url": "https://www.linkedin.com/in/bhanusharma11",
+   "followers": 4142,
+   "why_tracked": "Hannah's size; Microsoft and Claude release explainers for finance and BI teams."
+  },
+  {
+   "creator": "John F. Myklusch",
+   "handle": "johnmambition",
+   "profile_url": "https://www.linkedin.com/in/johnmambition",
+   "followers": 3756,
+   "why_tracked": "CPA controller; AP and close controls framed as interview questions; posts rarely."
+  },
+  {
+   "creator": "Christina Ross",
+   "handle": "cfochristina",
+   "profile_url": "https://www.linkedin.com/in/cfochristina",
+   "followers": 25868,
+   "why_tracked": "Three-time CFO, now CEO; CFO leadership stories with numbers that earn shares."
+  },
+  {
+   "creator": "Don Brett",
+   "handle": "donbrett",
+   "profile_url": "https://www.linkedin.com/in/donbrett",
+   "followers": 18276,
+   "why_tracked": "CPG eCommerce executive briefings; number-led news template; CPG and PE audience."
+  },
+  {
+   "creator": "Ali Bilawal",
+   "handle": "thealibilawal",
+   "profile_url": "https://www.linkedin.com/in/thealibilawal",
+   "followers": 32132,
+   "why_tracked": "AI CFO Office editor; CFO news plus Claude workflows for finance leaders."
+  },
+  {
+   "creator": "Alyona Mysko",
+   "handle": "alyona-mysko",
+   "profile_url": "https://www.linkedin.com/in/alyona-mysko",
+   "followers": 40744,
+   "why_tracked": "Fuelfinance CEO; agentic CFO office, finance automations, The Finance Engineer Substack."
+  }
+ ],
+ "substack": [
+  {
+   "creator": "AI CFO Office",
+   "handle": "aicfooffice",
+   "user_id": 232172818,
+   "profile_url": "https://substack.com/@aicfooffice",
+   "followers": 60238,
+   "why_tracked": "Largest AI-for-CFO newsletter; Claude how-tos and live masterclasses sold to finance leaders."
+  },
+  {
+   "creator": "Nate's Newsletter (Nate B. Jones)",
+   "handle": "natesnewsletter",
+   "user_id": 119476445,
+   "profile_url": "https://substack.com/@natesnewsletter",
+   "followers": 187063,
+   "why_tracked": "General-AI giant; ceiling benchmark for story-led Notes with heavy replies."
+  },
+  {
+   "creator": "Jenny Ouyang (Build to Launch)",
+   "handle": "jennyouyang",
+   "user_id": 282291554,
+   "profile_url": "https://substack.com/@jennyouyang",
+   "followers": 19651,
+   "why_tracked": "General-AI builder; high-volume how-to Notes with own-post cards and strong comments."
+  },
+  {
+   "creator": "The Finance Engineer (Alyona Mysko)",
+   "handle": "thefinance",
+   "user_id": 512816041,
+   "profile_url": "https://substack.com/@thefinance",
+   "followers": 7850,
+   "why_tracked": "CFO-turned-founder writing AI for finance; closest mid-size peer on Hannah's topic."
+  },
+  {
+   "creator": "Craig Unsworth (Chiefly Product)",
+   "handle": "craigunsworth",
+   "user_id": 351367753,
+   "profile_url": "https://substack.com/@craigunsworth",
+   "followers": 5998,
+   "why_tracked": "PE portfolio operator voice; reaches the PE-backed executive audience Hannah wants."
+  },
+  {
+   "creator": "Hanna Danielak (AI for Accountants)",
+   "handle": "aiforaccountants",
+   "user_id": 487941737,
+   "profile_url": "https://substack.com/@aiforaccountants",
+   "followers": 2108,
+   "why_tracked": "AI-in-accounting news Notes in daily batches; tests stat-plus-takeaway at scale."
+  },
+  {
+   "creator": "Maribeth Martorana (The Strategy Signal)",
+   "handle": "maribethmartorana",
+   "user_id": 88088632,
+   "profile_url": "https://substack.com/@maribethmartorana",
+   "followers": 1403,
+   "why_tracked": "CFA executive adviser near Hannah's subscriber count; about three Notes a day."
+  },
+  {
+   "creator": "Jimmy Chim (Jimmy's AI Guides)",
+   "handle": "jimmychim",
+   "user_id": 121336715,
+   "profile_url": "https://substack.com/@jimmychim",
+   "followers": 1309,
+   "why_tracked": "Finance and ops AI guides; overlapping audience, mutual restacks with Hannah."
+  },
+  {
+   "creator": "Dudy Weizman (FP&A in Action)",
+   "handle": "dudyweizman",
+   "user_id": 193144828,
+   "profile_url": "https://substack.com/@dudyweizman",
+   "followers": 802,
+   "why_tracked": "FP&A practitioner near Hannah's size; FP&A case Notes plus casual one-liners."
+  },
+  {
+   "creator": "Capital Efficient AI",
+   "handle": "capitalefficientai",
+   "user_id": 76761429,
+   "profile_url": "https://substack.com/@capitalefficientai",
+   "followers": 470,
+   "why_tracked": "Exec AI-to-P&L writer, smallest peer; grows by restacking others with comment."
+  }
+ ]
+}
