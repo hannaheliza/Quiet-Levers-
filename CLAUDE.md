@@ -58,6 +58,7 @@ If a draft drifts toward personal/employer narrative, stop and reframe before co
 
 ## Where things live
 - Brand / lanes / audience / guardrails → `inputs/brand/brand.md`
+- Colours, fonts, logos and graphic sizes → `brand/BRAND.md` (the old beige / dark green look is retired)
 - How Hannah sounds → `Newsletter voice/` (voice.md, never-use.md, samples-posts.md, samples-notes.md;
   index in its README.md). When she says "never use X", add it to `Newsletter voice/never-use.md`.
 - What to post on LinkedIn and Notes, and which guide to attach → `Post rules/`

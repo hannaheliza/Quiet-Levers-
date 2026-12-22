@@ -31,10 +31,18 @@ Single source of truth. CLAUDE.md, the drafting skill, and the research subagent
   what it means for the business: speed and cost of the finance function, decision quality,
   risk and controls, portfolio-wide consistency. Credential "FP&A director" can lead as
   expertise; never pair it with anything that implies a second job. Posts sign off "— Hannah."
-- **Palette:** beige `#F5F0E8` (bg), dark green `#1A3D2B` (primary text), lilac `#C0ADE8`
-  (separator accent), neon yellow `#C8D400` (dot/punctuation accent), ink blue `#5939B2`
-  (the handwritten note in the Substack header, sampled 2026-11-05: subheads and underlines on graphics).
-  The Substack site theme itself is beige `#F2EEE7` / dark green `#1E3B29`.
+- **Look (revised 2026-11-27):** colours, type, logo and graphic sizes live in `brand/BRAND.md`
+  (logos and fonts in `brand/handoff-extracted/quiet-levers-brand/logos/` and `fonts/`). Read it
+  before making any visual. In short: ink `#141414` and coral `#E8643A` on stone `#E9E3D8`, paper
+  `#F6F2EA` for cards, hairline `#CFC7B8`, ink-muted `#5A554D` for captions. Lilac `#DCD0F5` is the
+  main highlighter; yellow `#E9FF4D` at most once per graphic. Coral is a fill only, never text on
+  stone (use coral-text `#A33A16` when coral-coloured text must be readable). Dark pieces sit on
+  `#1F1E1C` with stone text. Inter Tight 800 for headlines, Inter for text, JetBrains Mono for
+  code; no serif, italic-serif or handwritten fonts. Square corners (cards 6px max), no gradients
+  or shadows. Where `brand/BRAND.md` and the Design System page differ, BRAND.md wins.
+  The old beige / dark green / neon yellow / ink blue palette is retired: don't use it.
+  **Still old (checked 2026-12-21):** the Substack site theme is beige `#F2EEE7` / dark green
+  `#1E3B29`. Only Hannah can change it, in Substack settings.
 
 ## Content lanes (keep the mix roughly here)
 - **Lane A — Finance / FP&A  (~85–90%, the anchor):** close automation, variance commentary,

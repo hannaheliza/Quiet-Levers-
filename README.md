@@ -9,6 +9,7 @@ The skills behind Quiet Levers, and the files those skills read. A copy of the w
 | `Post rules/` | What to post on LinkedIn and Substack Notes: the reach, trust and proof buckets, which guide to attach, and which newsletters to read. **These win over the playbooks, scoring rules and skills.** |
 | `Newsletter voice/` | How Hannah sounds, real samples, and the never-use list |
 | `inputs/brand/brand.md` | Audience, topics and the hard limits |
+| `brand/BRAND.md` | Colours, fonts, logo and graphic sizes. Logos and fonts are in `brand/handoff-extracted/quiet-levers-brand/`; the reference images stay on the computer |
 | `inputs/templates/` | Article shapes and the publishing-day checklist |
 | `evals/` | Scoring rules for Notes and LinkedIn posts |
 | `outputs/analysis/` | The LinkedIn and Notes playbooks |
