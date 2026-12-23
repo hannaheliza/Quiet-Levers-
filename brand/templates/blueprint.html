@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Agent team: blueprint (sky)</title><style>
+@font-face{font-family:"Inter Tight";src:url("../handoff-extracted/quiet-levers-brand/fonts/InterTight.ttf") format("truetype");font-weight:100 900;}
+@font-face{font-family:"Inter";src:url("../handoff-extracted/quiet-levers-brand/fonts/Inter.ttf") format("truetype");font-weight:100 900;}
+@font-face{font-family:"JetBrains Mono";src:url("../handoff-extracted/quiet-levers-brand/fonts/JetBrainsMono.ttf") format("truetype");font-weight:100 900;}
+:root{--ink:#141414;--muted:#5A554D;--coral:#E8643A;--sky:#CFE0EE;--wash:#EEF4F9;--line:#CAD9E6;--yellow:#E9FF4D;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:1080px;height:1350px;background-color:#FFFFFF;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='27' height='27'%3E%3Ccircle cx='1.5' cy='1.5' r='1.5' fill='%23C9D7E5'/%3E%3C/svg%3E");background-position:14px 14px;}
+body{font-family:"Inter",sans-serif;color:var(--ink);overflow:hidden;}
+.page{width:1080px;height:1350px;padding:58px 56px 56px;display:flex;flex-direction:column;}
+.chart{display:flex;flex-direction:column;align-items:center;}
+.node{background:#FFFFFF;border:2px solid var(--ink);text-align:left;}
+.nh{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--ink);padding:7px 14px;font-family:"JetBrains Mono";font-size:15px;font-weight:700;letter-spacing:.5px;}
+.nh .d{display:flex;align-items:center;gap:9px;}
+.nh i{width:12px;height:12px;background:var(--coral);display:block;}
+.nh i.k{background:var(--ink);}
+.nb{padding:16px 18px 20px;}
+.nb b{display:block;font-family:"Inter Tight";font-weight:800;font-size:34px;line-height:40px;letter-spacing:-1px;}
+.nb p{font-size:21px;line-height:28px;color:var(--muted);margin-top:4px;}
+.you{width:600px;}
+.you .nh{background:var(--ink);color:#fff;}
+.rev{width:600px;}
+.rev .nh{background:var(--sky);}
+.vl{width:2px;height:30px;background:var(--ink);position:relative;}
+.dot{width:12px;height:12px;background:var(--coral);border:2px solid var(--ink);}
+.bar{width:calc(100% - (100% - 36px)/3);height:2px;background:var(--ink);}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:100%;}
+.col{display:flex;flex-direction:column;align-items:center;}
+.three .node{width:100%;flex:1;}
+.three .nb b{font-size:27px;line-height:32px;letter-spacing:-.7px;}
+.three .nb p{font-size:20px;line-height:26px;}
+.src{width:100%;border:2px dashed var(--ink);background:#FFFFFF;padding:14px 18px;display:flex;align-items:center;gap:10px;font-family:"JetBrains Mono";}
+.src .l{font-size:16px;font-weight:700;color:var(--muted);}
+.chip{font-size:17px;font-weight:600;background:var(--wash);padding:5px 10px;}
+.ro{margin-left:auto;font-size:15px;font-weight:700;background:var(--ink);color:#fff;padding:6px 10px;}
+.dl{width:0;height:30px;border-left:2px dashed var(--ink);}
+.spec{width:100%;background:#FFFFFF;border:1px solid var(--line);padding:18px 18px 20px;align-self:stretch;}
+.three.specs{align-items:start;}
+.fl{font-family:"JetBrains Mono";font-size:16px;font-weight:700;color:var(--muted);}
+.fl + .wf{margin-top:8px;}
+.wf{font-family:"Inter Tight";font-weight:800;font-size:22px;line-height:28px;letter-spacing:-.3px;background:var(--ink);color:#fff;padding:9px 12px;}
+.wf + .wf{margin-top:8px;}
+.fl.s{margin-top:20px;}
+.tree{list-style:none;margin-top:6px;}
+.tree li{display:grid;grid-template-columns:34px 1fr;font-size:20px;line-height:26px;padding:5px 0;}
+.tree li::before{content:"\251C\2500";font-family:"JetBrains Mono";font-size:18px;color:var(--muted);}
+.tree li:last-child::before{content:"\2514\2500";}
+.close{margin-top:auto;font-family:"Inter Tight";font-weight:800;font-size:37px;line-height:50px;letter-spacing:-1.2px;}
+.close span.p{background:#FFFFFF;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 6px 0 0;}
+.hl{background:var(--yellow);padding:0 8px;white-space:nowrap;}
+</style></head>
+<body><div class="page">
+<div class="chart">
+ <div class="node you"><div class="nh"><span class="d"><i></i>you</span><span>person</span></div><div class="nb"><b>You</b><p>Approve anything going to the board, a lender or the ERP</p></div></div>
+ <div class="vl"></div>
+ <div class="node rev"><div class="nh"><span class="d"><i class="k"></i>reviewer</span><span>agent</span></div><div class="nb"><b>Reviewer agent</b><p>Checks every output before it reaches you</p></div></div>
+ <div class="vl"></div>
+ <div class="bar"></div>
+ <div class="three">
+  <div class="col"><div class="vl"></div><div class="node"><div class="nh"><span class="d"><i class="k"></i>close</span><span>agent</span></div><div class="nb"><b>Close agent</b><p>Runs the month-end close, chases breaks</p></div></div></div>
+  <div class="col"><div class="vl"></div><div class="node"><div class="nh"><span class="d"><i class="k"></i>reporting</span><span>agent</span></div><div class="nb"><b>Reporting &amp; budgeting agent</b><p>Board pack, forecast and budget</p></div></div></div>
+  <div class="col"><div class="vl"></div><div class="node"><div class="nh"><span class="d"><i class="k"></i>liquidity</span><span>agent</span></div><div class="nb"><b>Liquidity agent</b><p>Cash, covenants, the <span style="white-space:nowrap">13-week</span> view</p></div></div></div>
+ </div>
+ <div class="three"><div class="col"><div class="vl"></div></div><div class="col"><div class="vl"></div></div><div class="col"><div class="vl"></div></div></div>
+ <div class="src"><span class="l">pulls the latest from:</span><span class="chip">Email</span><span class="chip">Teams / Slack</span><span class="chip">Obsidian notes</span><span class="ro">read-only</span></div>
+ <div class="three"><div class="col"><div class="dl"></div></div><div class="col"><div class="dl"></div></div><div class="col"><div class="dl"></div></div></div>
+ <div class="three specs">
+  <div class="spec"><div class="fl">workflows/</div><div class="wf">Close checklist</div><div class="fl s">skills/</div>
+   <ul class="tree"><li>Bank rec tie-out</li><li>Accrual roll-forward</li><li>Balance sheet flux</li></ul></div>
+  <div class="spec"><div class="fl">workflows/</div><div class="wf">Board pack assembly</div><div class="wf">Budget build</div><div class="fl s">skills/</div>
+   <ul class="tree"><li>Variance commentary, first draft</li><li>KPI pack from your definitions</li><li>Board-question review</li></ul></div>
+  <div class="spec"><div class="fl">workflows/</div><div class="wf">13-week cash update</div><div class="fl s">skills/</div>
+   <ul class="tree"><li>Daily cash position</li><li>Covenant headroom check</li></ul></div>
+ </div>
+</div>
+<div class="close"><span class="p">Build solid skills and evals first.</span><br><span class="hl">Only move to agents when the task truly requires it.</span></div>
+</div></body></html>

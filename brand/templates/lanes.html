@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Agent team: lanes (sky)</title><style>
+@font-face{font-family:"Inter Tight";src:url("../handoff-extracted/quiet-levers-brand/fonts/InterTight.ttf") format("truetype");font-weight:100 900;}
+@font-face{font-family:"Inter";src:url("../handoff-extracted/quiet-levers-brand/fonts/Inter.ttf") format("truetype");font-weight:100 900;}
+@font-face{font-family:"JetBrains Mono";src:url("../handoff-extracted/quiet-levers-brand/fonts/JetBrainsMono.ttf") format("truetype");font-weight:100 900;}
+:root{--ink:#141414;--muted:#5A554D;--coral:#E8643A;--sky:#CFE0EE;--yellow:#E9FF4D;--wash:#EEF4F9;--line:#CAD9E6;--stone:#E9E3D8;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:1080px;height:1350px;background:#FFFFFF;}
+body{font-family:"Inter",sans-serif;color:var(--ink);overflow:hidden;}
+.page{width:1080px;height:1350px;padding:60px 56px 58px;display:flex;flex-direction:column;}
+.top{display:grid;grid-template-columns:1fr 64px 1fr;align-items:stretch;}
+.blk{padding:26px 26px;border-radius:6px;display:grid;grid-template-columns:48px 1fr;column-gap:16px;align-items:start;}
+.blk.you{background:var(--ink);color:#fff;}
+.blk.rev{background:var(--sky);}
+.sq{width:48px;height:48px;background:var(--ink);color:#fff;font-family:"Inter Tight";font-weight:800;font-size:23px;display:flex;align-items:center;justify-content:center;border-radius:3px;}
+.sq.c{background:var(--coral);color:var(--ink);}
+.blk b{display:block;font-family:"Inter Tight";font-weight:800;font-size:34px;line-height:40px;letter-spacing:-1px;}
+.blk p{font-size:21px;line-height:28px;margin-top:4px;}
+.blk.you p{color:#CFC9C0;}
+.tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:4px 9px;border-radius:3px;}
+.tag.p{border:1.5px solid #8A847A;color:#E8E3DA;}
+.tag.a{background:var(--coral);color:var(--ink);}
+.arr{display:flex;align-items:center;justify-content:center;font-family:"Inter Tight";font-weight:800;font-size:40px;color:var(--ink);}
+.src{margin-top:28px;display:flex;align-items:center;gap:10px;padding:14px 0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);}
+.src .l{font-size:14px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-right:6px;}
+.chip{font-family:"JetBrains Mono";font-size:18px;font-weight:600;background:var(--wash);padding:6px 12px;border-radius:3px;}
+.ro{margin-left:auto;font-size:14px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;background:var(--ink);color:#fff;padding:7px 11px;border-radius:3px;}
+.lanes{margin-top:28px;flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.lane{background:var(--wash);border-radius:6px;padding:24px 20px 22px;display:flex;flex-direction:column;}
+.hd{display:grid;grid-template-columns:42px 1fr;column-gap:14px;align-items:start;}
+.hd .sq{width:42px;height:42px;font-size:21px;}
+.hd b{display:block;font-family:"Inter Tight";font-weight:800;font-size:28px;line-height:33px;letter-spacing:-.8px;}
+.lane > p{font-size:20px;line-height:27px;color:var(--muted);margin-top:14px;min-height:54px;}
+.lane .tag{align-self:flex-start;margin-top:12px;}
+.lab{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:22px;padding-top:18px;border-top:1px solid var(--line);}
+.wf{background:var(--ink);color:#fff;font-weight:700;font-size:20px;line-height:26px;padding:12px 14px;border-radius:4px;margin-top:10px;}
+.lab.s{border-top:0;padding-top:0;margin-top:0;}
+.join{flex:1;min-height:28px;margin:10px 0 12px 21px;border-left:2px dashed var(--muted);}
+.skills{display:flex;flex-direction:column;}
+.sk{background:#FFFFFF;font-size:20px;line-height:26px;padding:12px 14px;border-radius:4px;margin-top:10px;}
+.close{margin-top:36px;font-family:"Inter Tight";font-weight:800;font-size:50px;line-height:60px;letter-spacing:-1.8px;}
+.hl{background:var(--yellow);padding:0 8px;white-space:nowrap;}
+</style></head>
+<body><div class="page">
+<div class="top">
+ <div class="blk you"><div class="sq c">Y</div><div><b>You</b><p>Approve anything going to the board, a lender or the ERP</p><span class="tag p">Person</span></div></div>
+ <div class="arr">&larr;</div>
+ <div class="blk rev"><div class="sq">Rv</div><div><b>Reviewer agent</b><p>Checks every output before it reaches you</p><span class="tag a">Agent</span></div></div>
+</div>
+<div class="src"><span class="l">Pulls the latest from</span><span class="chip">Email</span><span class="chip">Teams / Slack</span><span class="chip">Obsidian notes</span><span class="ro">Read only</span></div>
+<div class="lanes">
+ <div class="lane"><div class="hd"><div class="sq">C</div><b>Close agent</b></div><p>Runs the month-end close, chases breaks</p>
+  <div class="lab">Runs these workflows</div><div class="wf">Close checklist</div>
+  <div class="join"></div><div class="skills"><div class="lab s">Built from these skills</div><div class="sk">Bank rec tie-out</div><div class="sk">Accrual roll-forward</div><div class="sk">Balance sheet flux</div></div></div>
+ <div class="lane"><div class="hd"><div class="sq">R</div><b>Reporting &amp; budgeting agent</b></div><p>Board pack, forecast and budget</p>
+  <div class="lab">Runs these workflows</div><div class="wf">Board pack assembly</div><div class="wf">Budget build</div>
+  <div class="join"></div><div class="skills"><div class="lab s">Built from these skills</div><div class="sk">Variance commentary, first draft</div><div class="sk">KPI pack from your definitions</div><div class="sk">Board-question review</div></div></div>
+ <div class="lane"><div class="hd"><div class="sq">L</div><b>Liquidity agent</b></div><p>Cash, covenants, the <span style="white-space:nowrap">13-week</span> view</p>
+  <div class="lab">Runs these workflows</div><div class="wf">13-week cash update</div>
+  <div class="join"></div><div class="skills"><div class="lab s">Built from these skills</div><div class="sk">Daily cash position</div><div class="sk">Covenant headroom check</div></div></div>
+</div>
+<div class="close">Build solid skills and evals first.<br>Only move to agents<br><span class="hl">when the task truly requires it.</span></div>
+</div></body></html>
